@@ -44,7 +44,7 @@ export function Navbar({ cartCount = 0 }) {
             </span>
           </Link>
 
-          <div className="hidden md:flex items-center gap-1 rounded-full border border-ink/10 dark:border-white/12 bg-surface dark:bg-dark-surface px-3 py-1.5 shadow-(--shadow-soft)">
+          <div className="hidden lg:flex items-center gap-1 rounded-full border border-ink/10 dark:border-white/12 bg-surface dark:bg-dark-surface px-3 py-1.5 shadow-(--shadow-soft)">
             <MapPin className="h-3.5 w-3.5 text-flame-text dark:text-flame-dark shrink-0" aria-hidden="true" />
             <label htmlFor="city-selector" className="sr-only">
               Select delivery city

@@ -158,7 +158,7 @@ export default function Profile() {
               id="pref-spice"
               value={preferences.spiceTolerance}
               onChange={(e) => updatePreferences({ spiceTolerance: Number(e.target.value) })}
-              className="h-10 rounded-full border border-ink/15 dark:border-white/15 bg-surface dark:bg-dark-surface px-3 text-xs font-semibold text-ink dark:text-dark-text"
+              className="min-h-[40px] rounded-full border border-ink/15 dark:border-white/15 bg-surface dark:bg-dark-surface px-3.5 py-1 text-xs font-semibold leading-normal text-ink dark:text-dark-text"
             >
               <option value={0}>Mild (0)</option>
               <option value={1}>Gentle (1)</option>
