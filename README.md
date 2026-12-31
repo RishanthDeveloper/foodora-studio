@@ -48,15 +48,19 @@ Most food-delivery interfaces overwhelm diners with cluttered banners, hidden de
 
 ---
 
-## Screenshots
+## Screenshots (Before & After Audit)
 
-| Home (Mobile 390px) | Discover (Mobile 390px) | Restaurant Menu |
-| :---: | :---: | :---: |
-| ![Home Mobile](docs/screenshots/home-mobile.png) | ![Discover Mobile](docs/screenshots/discover-mobile.png) | ![Restaurant Mobile](docs/screenshots/restaurant-mobile.png) |
-
-| Food Mood (Mobile 390px) | Order Tracking (Mobile 390px) |
+| Before Audit (Home) | After Audit (Home — Real Photos & TN Editorial) |
 | :---: | :---: |
-| ![Mood Mobile](docs/screenshots/mood-mobile.png) | ![Tracking Mobile](docs/screenshots/tracking-mobile.png) |
+| ![Before Home](docs/screenshots/before-home.png) | ![After Home](docs/screenshots/after-home.png) |
+
+| Before Audit (Discover) | After Audit (Discover — Tamil Nadu Kitchens) |
+| :---: | :---: |
+| ![Before Discover](docs/screenshots/before-discover-fallback.png) | ![After Discover](docs/screenshots/after-discover.png) |
+
+| After Audit (Mobile 390px) |
+| :---: |
+| ![After Mobile Home](docs/screenshots/after-home-390.png) |
 
 ---
 
@@ -128,7 +132,7 @@ foodora-studio/
 
 ## Image Attribution
 
-All restaurant cover illustrations and dish category illustrations in `public/images/` are original locally generated vector artworks created for Foodora Studio. See [public/images/ATTRIBUTION.md](public/images/ATTRIBUTION.md) for details.
+All 32 photographs in `public/images/photos/` are real, free-licensed photographs sourced from Wikimedia Commons and converted to local WebP (`900x600`, under 200 KB each). See [public/images/ATTRIBUTION.md](public/images/ATTRIBUTION.md) for photographer, license, and source URLs.
 
 ## Author
 
