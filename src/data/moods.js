@@ -3,7 +3,7 @@ export const MOODS = [
     id: 'comfort',
     label: 'Comfort',
     subtitle: 'Warm, rich & soul-soothing',
-    description: 'Slow-simmered dals, buttery gravies, khichdi bowls, and gentle spice.',
+    description: 'Ven pongal, arisi paruppu sadam, bun parotta, and gentle home-style curries.',
     match: (dish) => dish.richness >= 2 && dish.spiceLevel <= 2 && (dish.moodTags.includes('comfort') || dish.richness === 3),
     explain: (dish) => {
       const reasons = [];
@@ -17,7 +17,7 @@ export const MOODS = [
     id: 'spicy',
     label: 'Spicy',
     subtitle: 'Bold chilli & peppercorn heat',
-    description: 'Fiery Guntur, Chettinad, Kolhapuri, and Sichuan plates that wake the palate.',
+    description: 'Fiery Chettinad, Madurai pepper, Kongu Pallipalayam, and chilli-oil plates.',
     match: (dish) => dish.spiceLevel >= 2 && (dish.moodTags.includes('spicy') || dish.spiceLevel === 3),
     explain: (dish) => {
       const reasons = [];
@@ -44,7 +44,7 @@ export const MOODS = [
     id: 'sweet',
     label: 'Sweet',
     subtitle: 'Mithai, bakes & caramel notes',
-    description: 'Cardamom-infused desserts, artisanal tarts, and warm gulab-style treats.',
+    description: 'Tirunelveli wheat halwa, paal payasam, Madurai jigarthanda, and warm tarts.',
     match: (dish) => dish.sweetness >= 2 || dish.moodTags.includes('sweet') || dish.categories.includes('Desserts'),
     explain: (dish) => {
       const reasons = [];

@@ -18,13 +18,25 @@ const getInitialTheme = () => {
   return 'light';
 };
 
-export const CITIES = ['Bengaluru', 'Mumbai', 'Delhi NCR', 'Hyderabad', 'Chennai'];
+export const CITIES = [
+  'Chennai',
+  'Coimbatore',
+  'Madurai',
+  'Tiruchirappalli',
+  'Salem',
+  'Tirunelveli',
+  'Erode',
+  'Vellore',
+  'Thanjavur',
+  'Karur',
+  'Tiruppur',
+];
 
 export const useUiStore = create(
   persist(
     (set, get) => ({
       theme: getInitialTheme(),
-      selectedCity: 'Bengaluru',
+      selectedCity: 'Chennai',
       toasts: [],
       isMobileMenuOpen: false,
       compareIds: [],

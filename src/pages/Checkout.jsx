@@ -61,7 +61,7 @@ export default function Checkout() {
   const [newAddr, setNewAddr] = useState({
     label: 'Home',
     line1: '',
-    city: 'Bengaluru',
+    city: 'Chennai',
     pincode: '',
   });
   const [addrErrors, setAddrErrors] = useState({});
@@ -128,7 +128,7 @@ export default function Checkout() {
     const id = addAddress({ ...newAddr, isDefault: true });
     setSelectedAddressId(id);
     setShowNewAddrForm(false);
-    setNewAddr({ label: 'Home', line1: '', city: 'Bengaluru', pincode: '' });
+    setNewAddr({ label: 'Home', line1: '', city: 'Chennai', pincode: '' });
     addToast({ title: 'Address saved', type: 'success', duration: 2000 });
   };
 

@@ -17,7 +17,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-muted dark:text-dark-muted">
-              Discover. Crave. Experience. An editorial restaurant discovery and curated food-ordering showcase crafted in India.
+              Discover. Crave. Experience. An editorial restaurant discovery and curated food-ordering showcase across Tamil Nadu.
             </p>
             <p className="mt-3 inline-block rounded-full bg-cream dark:bg-dark-elevated px-3 py-1 text-xs font-medium text-muted dark:text-dark-muted border border-ink/8 dark:border-white/10">
               Frontend Portfolio Demo — Ratings, delivery times, prices &amp; offers are sample data.

@@ -6,17 +6,17 @@ const DEFAULT_ADDRESSES = [
   {
     id: 'addr-home',
     label: 'Home',
-    line1: '42, 12th Main Road, Indiranagar',
-    city: 'Bengaluru',
-    pincode: '560038',
+    line1: '14, Habibullah Road, T. Nagar',
+    city: 'Chennai',
+    pincode: '600017',
     isDefault: true,
   },
   {
     id: 'addr-studio',
     label: 'Studio',
-    line1: '88, Lavelle Road, Shanthala Nagar',
-    city: 'Bengaluru',
-    pincode: '560001',
+    line1: '48, 2nd Avenue, Anna Nagar',
+    city: 'Chennai',
+    pincode: '600040',
     isDefault: false,
   },
 ];
@@ -24,10 +24,10 @@ const DEFAULT_ADDRESSES = [
 export const useUserStore = create(
   persist(
     (set, get) => ({
-      favouriteRestaurantIds: ['kaveri-brass-kitchen', 'karavali-coast-house'],
+      favouriteRestaurantIds: ['kaveri-brass-kitchen', 'vaigai-kari-virundhu'],
       favouriteDishIds: [],
       recentlyViewedIds: [],
-      recentSearches: ['Masala Dosa', 'Biryani', 'Sourdough Pizza'],
+      recentSearches: ['Ghee Roast Dosa', 'Kothu Parotta', 'Ambur Biryani'],
       savedAddresses: DEFAULT_ADDRESSES,
       orders: [],
       preferences: {

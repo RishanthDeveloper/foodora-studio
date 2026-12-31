@@ -100,7 +100,7 @@ export default function Search() {
             type="text"
             value={inputValue}
             onChange={(e) => handleSearchChange(e.target.value)}
-            placeholder="Try “biryani”, “ghee roast”, “sourdough”, “millet”..."
+            placeholder="Try “kothu parotta”, “ghee roast”, “jigarthanda”, “biryani”..."
             className="h-13 w-full rounded-full border border-ink/15 dark:border-white/15 bg-surface dark:bg-dark-surface pl-12 pr-12 text-base text-ink dark:text-dark-text shadow-(--shadow-soft)"
           />
           {inputValue && (
@@ -189,7 +189,7 @@ export default function Search() {
             No matches for “{inputValue}”
           </h2>
           <p className="mt-2 text-sm text-muted dark:text-dark-muted">
-            Try searching for a regional cuisine like Coastal, Hyderabadi, or ingredients like saffron, ghee, or millet.
+            Try searching for Chettinad, Kongu, Ambur Biryani, or ingredients like seeraga samba, ghee, or millet.
           </p>
           <button
             type="button"
