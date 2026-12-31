@@ -65,13 +65,13 @@ export function Navbar({ cartCount = 0 }) {
         </div>
 
         {/* Center: Primary Navigation */}
-        <nav aria-label="Primary" className="hidden lg:flex items-center gap-1">
+        <nav aria-label="Primary" className="hidden lg:flex items-center gap-1 shrink-0">
           {navLinks.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `rounded-full px-3.5 py-2 text-sm font-medium transition ${
+                `whitespace-nowrap rounded-full px-3 py-2 text-sm font-medium transition ${
                   isActive
                     ? 'bg-ink text-cream dark:bg-dark-text dark:text-ink'
                     : 'text-body dark:text-dark-text hover:bg-ink/6 dark:hover:bg-white/8'
