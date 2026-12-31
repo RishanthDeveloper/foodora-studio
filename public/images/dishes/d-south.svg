@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="South Indian Plate">
+  <rect width="600" height="400" fill="#2C3E2D"/>
+  <circle cx="300" cy="200" r="150" fill="#F05A28" opacity="0.14"/>
+  <ellipse cx="300" cy="215" rx="145" ry="95" fill="#F7F4EF" opacity="0.95"/>
+              <path d="M180 230 Q300 130 420 220 Q320 250 180 230Z" fill="#D49A45"/>
+              <circle cx="220" cy="180" r="24" fill="#F05A28"/>
+              <circle cx="375" cy="180" r="22" fill="#83A66B"/>
+</svg>

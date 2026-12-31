@@ -4,6 +4,7 @@ import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import { Layout } from './components/layout/Layout';
 import { CardSkeleton } from './components/common/Skeleton';
+import { useCartStore } from './store/cartStore';
 
 const Home = lazy(() => import('./pages/Home'));
 const Discover = lazy(() => import('./pages/Discover'));
@@ -65,11 +66,15 @@ function AnimatedRoutes() {
 }
 
 export default function App() {
+  const cartCount = useCartStore((s) =>
+    s.items.reduce((sum, item) => sum + (item.quantity || 1), 0)
+  );
+
   return (
     <ErrorBoundary>
       <MotionConfig reducedMotion="user">
         <BrowserRouter>
-          <Layout cartCount={0}>
+          <Layout cartCount={cartCount}>
             <AnimatedRoutes />
           </Layout>
         </BrowserRouter>

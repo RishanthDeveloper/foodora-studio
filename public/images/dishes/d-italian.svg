@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Wood-Fired Bake">
+  <rect width="600" height="400" fill="#2A211E"/>
+  <circle cx="300" cy="200" r="150" fill="#F05A28" opacity="0.14"/>
+  <circle cx="300" cy="200" r="115" fill="#D99B52"/>
+              <circle cx="300" cy="200" r="98" fill="#F7F4EF"/>
+              <circle cx="300" cy="200" r="84" fill="#F05A28" opacity="0.85"/>
+              <circle cx="268" cy="175" r="14" fill="#FFF8F0"/><circle cx="332" cy="185" r="14" fill="#FFF8F0"/>
+              <circle cx="295" cy="232" r="14" fill="#FFF8F0"/><circle cx="325" cy="225" r="8" fill="#83A66B"/>
+</svg>

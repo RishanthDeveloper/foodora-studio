@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Saffron & Pistachio">
+  <defs>
+    <radialGradient id="g-r16" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#D99B52" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#362328" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="#362328"/>
+  <rect width="600" height="400" fill="url(#g-r16)"/>
+  <circle cx="90" cy="80" r="46" fill="#D99B52" opacity="0.14"/>
+  <circle cx="515" cy="325" r="64" fill="#FCF6F0" opacity="0.08"/>
+  <circle cx="300" cy="205" r="105" fill="#FCF6F0"/>
+              <circle cx="270" cy="200" r="28" fill="#D97B38"/><circle cx="330" cy="200" r="28" fill="#D97B38"/>
+              <circle cx="300" cy="175" r="26" fill="#D99B52"/><circle cx="300" cy="175" r="8" fill="#83A66B"/>
+</svg>

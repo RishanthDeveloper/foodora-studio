@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Pan-Asian Bowl">
+  <rect width="600" height="400" fill="#1D2D27"/>
+  <circle cx="300" cy="200" r="150" fill="#83A66B" opacity="0.14"/>
+  <circle cx="300" cy="200" r="110" fill="#F7F4EF"/>
+              <circle cx="300" cy="200" r="86" fill="#83A66B" opacity="0.28"/>
+              <circle cx="265" cy="185" r="24" fill="#83A66B" opacity="0.9"/>
+              <circle cx="332" cy="185" r="24" fill="#83A66B"/>
+              <circle cx="300" cy="232" r="26" fill="#D99B52"/>
+</svg>
