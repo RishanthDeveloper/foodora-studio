@@ -23,57 +23,61 @@ import { DishCard } from '../components/food/DishCard';
 gsap.registerPlugin(ScrollTrigger);
 
 const CUISINE_CATEGORIES = [
-  { label: 'South Indian', note: 'Dosa, Idli & Filter Kaapi' },
-  { label: 'North Indian', note: 'Tandoor & Copper Dals' },
-  { label: 'Coastal', note: 'Ghee Roast & Coconut' },
-  { label: 'Hyderabadi', note: 'Saffron Dum Biryani' },
-  { label: 'Pan-Asian', note: 'Dim Sum & Wok Bowls' },
-  { label: 'Italian', note: '72h Sourdough Pies' },
-  { label: 'Healthy', note: 'Millet & Harvest Bowls' },
-  { label: 'Desserts', note: 'Mithai & Artisanal Bakes' },
+  { label: 'Filter Coffee & Tiffin', note: 'Idli, Pongal & Brass Kaapi' },
+  { label: 'Chettinad', note: 'Karaikudi Masala & Pepper' },
+  { label: 'Madurai Non-Veg', note: 'Kothu Parotta & Kari Dosa' },
+  { label: 'Kongu', note: 'Pallipalayam & Arisi Paruppu' },
+  { label: 'Ambur Biryani', note: 'Seeraga Samba Handis' },
+  { label: 'Coastal Seafood', note: 'Vanjaram & Meen Kuzhambu' },
+  { label: 'Banana Leaf Meals', note: '14-Item Tamil Virundhu' },
+  { label: 'Tirunelveli', note: 'Wheat Halwa & Sodhi' },
 ];
 
 const COLLECTIONS = [
   {
-    name: 'Coastal Trails',
-    subtitle: 'Mangalorean ghee roasts, appams & pepper curries',
-    count: '2 Kitchens',
+    name: 'Madurai Night Kitchens',
+    subtitle: "Madurai's best late-night kothu parotta, kari dosa, bun parotta & salna.",
+    count: '3 Kitchens',
+    image: '/images/photos/kothu-parotta.webp',
   },
   {
-    name: 'Royal Dum Kitchens',
-    subtitle: 'Saffron-sealed handis and slow-pounded haleem',
+    name: 'Seeraga Samba Biryanis',
+    subtitle: 'Wood-fired Ambur and Dindigul short-grain biryanis with brinjal thokku.',
     count: '2 Kitchens',
+    image: '/images/photos/mutton-biryani.webp',
   },
   {
-    name: 'Pure Veg Icons',
-    subtitle: 'Heirloom tiffins, royal thalis & millet bowls',
+    name: 'Coromandel Coast',
+    subtitle: 'Tawa-seared vanjaram fry, prawn thokku & tangy meen kuzhambu.',
+    count: '2 Kitchens',
+    image: '/images/photos/fish-fry.webp',
+  },
+  {
+    name: 'Pure Veg Virundhu',
+    subtitle: 'Mylapore tiffins, Srirangam banana leaf meals & Coimbatore millet bowls.',
     count: '5 Kitchens',
-  },
-  {
-    name: 'Sweet Finale',
-    subtitle: 'Saffron tres leches, matka kulfi & warm jalebi',
-    count: '2 Kitchens',
+    image: '/images/photos/banana-leaf-meals.webp',
   },
 ];
 
 const SAMPLE_TESTIMONIALS = [
   {
     quote:
-      'The Taste Explorer helped me find a pepper-forward coastal curry without guessing spice levels.',
-    author: 'Ananya R.',
-    city: 'Bengaluru',
+      'Found Vaigai Kari Virundhu at 11 PM in Madurai — the kothu parotta and mutton salna arrived piping hot.',
+    author: 'Kavya N.',
+    city: 'Madurai',
   },
   {
     quote:
-      'Seeing delivery fees, GST, and coupon caps right inside the cart made checkout effortless.',
-    author: 'Kabir M.',
-    city: 'Mumbai',
+      'Seeing delivery fee, 5% GST, and CRAVE20 discount right inside the cart makes ordering straightforward.',
+    author: 'Arjun V.',
+    city: 'Chennai',
   },
   {
     quote:
-      'Food Mood matched my rainy-evening comfort craving to 24-hour Dal Bukhara in seconds.',
-    author: 'Meera S.',
-    city: 'Delhi NCR',
+      'Taste Explorer matched my mild-spice craving to Kongu arisi paruppu sadam in two clicks.',
+    author: 'Divya S.',
+    city: 'Coimbatore',
   },
 ];
 
@@ -99,13 +103,13 @@ export default function Home() {
         gsap.utils.toArray('.gsap-reveal').forEach((section) => {
           gsap.from(section, {
             opacity: 0,
-            y: 24,
-            duration: 0.65,
+            y: 20,
+            duration: 0.55,
             ease: 'power2.out',
             clearProps: 'transform,opacity',
             scrollTrigger: {
               trigger: section,
-              start: 'top 86%',
+              start: 'top 88%',
               once: true,
             },
           });
@@ -146,29 +150,29 @@ export default function Home() {
   };
 
   return (
-    <div ref={rootRef} className="pb-12">
-      {/* 1. Hero */}
-      <section className="mx-auto max-w-7xl px-4 pt-8 pb-10 sm:px-6 lg:px-8 lg:pt-12">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
-          <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2 rounded-full bg-sage/20 px-3.5 py-1.5 text-xs font-semibold text-sage-dark dark:text-sage">
+    <div ref={rootRef} className="pb-14">
+      {/* 1. Asymmetric Editorial Hero */}
+      <section className="mx-auto max-w-7xl px-4 pt-8 pb-12 sm:px-6 lg:px-8 lg:pt-12">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-6">
+            <div className="inline-flex items-center gap-2 rounded-full border border-turmeric/40 bg-turmeric/15 px-3.5 py-1.5 text-xs font-semibold text-turmeric-ink dark:text-turmeric">
               <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{timeOffer.badge} · {selectedCity} (Demo Data)</span>
+              <span>{timeOffer.badge} · {selectedCity} (Demo)</span>
             </div>
 
-            <h1 className="mt-4 font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.08] text-ink dark:text-dark-text">
+            <h1 className="mt-5 font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.06] text-ink dark:text-dark-text">
               Discover. Crave.{' '}
               <span className="text-flame-text dark:text-flame-dark">Experience.</span>
             </h1>
 
-            <p className="mt-4 max-w-xl text-base sm:text-lg leading-relaxed text-muted dark:text-dark-muted">
-              An editorial table for regional Indian kitchens, heirloom recipes, and flavour-first discovery across {selectedCity} and beyond.
+            <p className="mt-4 max-w-lg text-base sm:text-lg leading-relaxed text-muted dark:text-dark-muted">
+              From Mylapore brass filter coffee and Madurai late-night kothu parotta to wood-fired Ambur biryani across {selectedCity} and Tamil Nadu.
             </p>
 
             {/* Quick Search */}
             <form
               onSubmit={handleHeroSearch}
-              className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:items-center max-w-xl"
+              className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:items-center max-w-lg"
             >
               <label htmlFor="hero-search-input" className="sr-only">
                 Search restaurants, dishes, or cuisines
@@ -183,13 +187,13 @@ export default function Home() {
                   type="search"
                   value={heroQuery}
                   onChange={(e) => setHeroQuery(e.target.value)}
-                  placeholder="Search biryani, ghee roast, sourdough..."
-                  className="h-12 w-full rounded-full border border-ink/12 dark:border-white/15 bg-surface dark:bg-dark-surface pl-11 pr-4 text-sm text-ink dark:text-dark-text placeholder:text-muted dark:placeholder:text-dark-muted shadow-(--shadow-soft)"
+                  placeholder="Search kothu parotta, ghee roast, biryani..."
+                  className="h-12 w-full rounded-full border border-ink/15 dark:border-white/15 bg-surface dark:bg-dark-surface pl-11 pr-4 text-sm text-ink dark:text-dark-text placeholder:text-muted dark:placeholder:text-dark-muted"
                 />
               </div>
               <button
                 type="submit"
-                className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-flame px-6 text-sm font-semibold text-ink hover:brightness-95 transition shadow-(--shadow-soft)"
+                className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-flame px-6 text-sm font-semibold text-ink hover:brightness-95 transition"
               >
                 Search
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -203,7 +207,7 @@ export default function Home() {
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-cream dark:bg-dark-text dark:text-ink hover:opacity-90 transition"
               >
                 <Compass className="h-4 w-4" aria-hidden="true" />
-                Browse All 16 Kitchens
+                Browse 16 Kitchens
               </Link>
               <Link
                 to="/taste-explorer"
@@ -216,37 +220,37 @@ export default function Home() {
                 to="/mood"
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-ink/15 dark:border-white/15 bg-surface dark:bg-dark-surface px-5 py-2.5 text-sm font-semibold text-ink dark:text-dark-text hover:bg-ink/5 dark:hover:bg-white/8 transition"
               >
-                <Sparkles className="h-4 w-4 text-flame-text dark:text-flame-dark" aria-hidden="true" />
+                <Sparkles className="h-4 w-4 text-chilli dark:text-chilli-light" aria-hidden="true" />
                 Food Mood
               </Link>
             </div>
           </div>
 
           {/* Editorial Hero Visual */}
-          <div className="lg:col-span-5">
-            <div className="relative overflow-hidden rounded-[24px] bg-surface dark:bg-dark-surface p-3 shadow-(--shadow-float) border border-ink/10 dark:border-white/10">
-              <div className="aspect-[3/2] overflow-hidden rounded-[18px]">
+          <div className="lg:col-span-6">
+            <div className="overflow-hidden rounded-[20px] bg-surface dark:bg-dark-surface border border-ink/12 dark:border-white/12 shadow-(--shadow-card)">
+              <div className="aspect-[16/9] overflow-hidden">
                 <img
-                  src="/images/restaurants/r3.svg"
-                  alt="Karavali Coast House signature coastal plate"
-                  width={600}
-                  height={400}
+                  src="/images/photos/banana-leaf-meals.webp"
+                  alt="Traditional Tamil banana leaf virundhu meal with rice, sambar, and sides"
+                  width={900}
+                  height={600}
                   className="h-full w-full object-cover"
                 />
               </div>
-              <div className="mt-3 flex items-center justify-between gap-3 px-2 pb-1">
+              <div className="flex flex-wrap items-center justify-between gap-3 p-4 sm:px-5">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-flame-text dark:text-flame-dark">
-                    Time-Aware Demo Offer
+                  <p className="text-[11px] font-bold uppercase tracking-widest text-chilli dark:text-chilli-light">
+                    Time-Aware Demo Offer · {timeOffer.window}
                   </p>
-                  <p className="font-display text-base font-bold text-ink dark:text-dark-text">
+                  <p className="mt-0.5 font-display text-base font-bold text-ink dark:text-dark-text">
                     {timeOffer.title}
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => handleCopyCoupon(timeOffer.code)}
-                  className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full bg-flame px-3.5 text-xs font-bold text-ink hover:brightness-95 transition"
+                  className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full bg-flame px-4 text-xs font-bold text-ink hover:brightness-95 transition"
                 >
                   {copiedCode === timeOffer.code ? (
                     <>
@@ -267,14 +271,14 @@ export default function Home() {
       </section>
 
       {/* 2. Categories */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 border-t border-ink/8 dark:border-white/8">
         <div className="flex items-end justify-between gap-4">
           <div>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
-              Explore by Cuisine
+              Explore by Tamil Nadu Region
             </h2>
             <p className="mt-1 text-sm text-muted dark:text-dark-muted">
-              Jump straight into regional traditions or global craft kitchens.
+              From Mylapore tiffin counters to Kongu and Chettinad kitchens.
             </p>
           </div>
           <Link
@@ -285,17 +289,17 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-4">
           {CUISINE_CATEGORIES.map((cat) => (
             <Link
               key={cat.label}
               to={`/discover?cuisine=${encodeURIComponent(cat.label)}`}
-              className="group rounded-[14px] bg-surface dark:bg-dark-surface p-3.5 border border-ink/8 dark:border-white/10 shadow-(--shadow-soft) hover:border-flame/50 hover:-translate-y-0.5 transition"
+              className="group rounded-[14px] bg-surface dark:bg-dark-surface p-4 border border-ink/10 dark:border-white/10 hover:border-flame transition"
             >
-              <p className="font-display text-sm font-bold text-ink dark:text-dark-text group-hover:text-flame-text dark:group-hover:text-flame-dark">
+              <p className="font-display text-base font-bold text-ink dark:text-dark-text group-hover:text-flame-text dark:group-hover:text-flame-dark">
                 {cat.label}
               </p>
-              <p className="mt-1 text-[11px] leading-snug text-muted dark:text-dark-muted">
+              <p className="mt-1 text-xs text-muted dark:text-dark-muted">
                 {cat.note}
               </p>
             </Link>
@@ -304,14 +308,14 @@ export default function Home() {
       </section>
 
       {/* 3. Popular Restaurants */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-4">
           <div>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
-              Popular Kitchens
+              Featured Kitchens
             </h2>
             <p className="mt-1 text-sm text-muted dark:text-dark-muted">
-              Editorially selected kitchens with demo ratings and delivery estimates.
+              Chennai, Madurai, Coimbatore &amp; Vellore favourites (demo ratings).
             </p>
           </div>
           <Link
@@ -330,8 +334,87 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 4. Trending Dishes */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      {/* 4. Asymmetric Curated Collections */}
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
+          Curated Dining Trails
+        </h2>
+        <p className="mt-1 text-sm text-muted dark:text-dark-muted">
+          Editorial collections built around Tamil Nadu craft.
+        </p>
+
+        <div className="mt-6 grid grid-cols-1 gap-5 lg:grid-cols-12">
+          {/* Lead Large Card */}
+          <Link
+            to={`/discover?collection=${encodeURIComponent(COLLECTIONS[0].name)}`}
+            className="group lg:col-span-6 flex flex-col overflow-hidden rounded-[18px] bg-surface dark:bg-dark-surface border border-ink/10 dark:border-white/10 shadow-(--shadow-soft) hover:shadow-(--shadow-card) transition"
+          >
+            <div className="aspect-[16/9] overflow-hidden">
+              <img
+                src={COLLECTIONS[0].image}
+                alt={COLLECTIONS[0].name}
+                width={900}
+                height={600}
+                loading="lazy"
+                className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div className="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <span className="inline-block rounded-full bg-chilli/12 px-2.5 py-0.5 text-xs font-semibold text-chilli dark:text-chilli-light">
+                  {COLLECTIONS[0].count}
+                </span>
+                <h3 className="mt-3 font-display text-2xl font-bold text-ink dark:text-dark-text group-hover:text-flame-text dark:group-hover:text-flame-dark">
+                  {COLLECTIONS[0].name}
+                </h3>
+                <p className="mt-1.5 text-sm text-muted dark:text-dark-muted">
+                  {COLLECTIONS[0].subtitle}
+                </p>
+              </div>
+              <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-flame-text dark:text-flame-dark">
+                Explore trail
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </span>
+            </div>
+          </Link>
+
+          {/* 3 Stacked/Compact Cards */}
+          <div className="lg:col-span-6 grid grid-cols-1 gap-4">
+            {COLLECTIONS.slice(1).map((col) => (
+              <Link
+                key={col.name}
+                to={`/discover?collection=${encodeURIComponent(col.name)}`}
+                className="group flex flex-col sm:flex-row overflow-hidden rounded-[16px] bg-surface dark:bg-dark-surface border border-ink/10 dark:border-white/10 shadow-(--shadow-soft) hover:shadow-(--shadow-card) transition"
+              >
+                <div className="sm:w-44 shrink-0 aspect-[3/2] sm:aspect-auto overflow-hidden">
+                  <img
+                    src={col.image}
+                    alt={col.name}
+                    width={900}
+                    height={600}
+                    loading="lazy"
+                    className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col justify-center p-4">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-sage-dark dark:text-sage">
+                    {col.count}
+                  </span>
+                  <h3 className="mt-1 font-display text-lg font-bold text-ink dark:text-dark-text group-hover:text-flame-text dark:group-hover:text-flame-dark">
+                    {col.name}
+                  </h3>
+                  <p className="mt-1 text-xs text-muted dark:text-dark-muted">
+                    {col.subtitle}
+                  </p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Trending Dishes */}
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex items-end justify-between gap-4">
           <div>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
@@ -357,46 +440,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. Curated Collections */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
-          Curated Collections
-        </h2>
-        <p className="mt-1 text-sm text-muted dark:text-dark-muted">
-          Themed dining trails built around regional craft.
-        </p>
-
-        <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {COLLECTIONS.map((col) => (
-            <Link
-              key={col.name}
-              to={`/discover?collection=${encodeURIComponent(col.name)}`}
-              className="group flex flex-col justify-between rounded-[18px] bg-surface dark:bg-dark-surface p-5 border border-ink/8 dark:border-white/10 shadow-(--shadow-soft) hover:shadow-(--shadow-card) transition"
-            >
-              <div>
-                <span className="inline-block rounded-full bg-sage/20 px-2.5 py-0.5 text-[11px] font-semibold text-sage-dark dark:text-sage">
-                  {col.count}
-                </span>
-                <h3 className="mt-3 font-display text-xl font-bold text-ink dark:text-dark-text group-hover:text-flame-text dark:group-hover:text-flame-dark transition-colors">
-                  {col.name}
-                </h3>
-                <p className="mt-1.5 text-sm text-muted dark:text-dark-muted">{col.subtitle}</p>
-              </div>
-              <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-flame-text dark:text-flame-dark">
-                Explore trail
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
       {/* 6. Demo Offers */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="rounded-[24px] bg-surface dark:bg-dark-surface p-6 sm:p-8 border border-ink/8 dark:border-white/10 shadow-(--shadow-card)">
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <div className="rounded-[20px] bg-surface dark:bg-dark-surface p-6 sm:p-8 border border-ink/10 dark:border-white/10">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-widest text-flame-text dark:text-flame-dark">
+              <span className="text-xs font-bold uppercase tracking-widest text-flame-text dark:text-flame-dark">
                 Demo Offers · Click to Copy
               </span>
               <h2 className="mt-1 font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
@@ -412,7 +461,7 @@ export default function Home() {
             {activeCoupons.map((coupon) => (
               <div
                 key={coupon.code}
-                className="flex flex-col justify-between rounded-[14px] bg-cream dark:bg-dark-elevated p-4 border border-ink/8 dark:border-white/10"
+                className="flex flex-col justify-between rounded-[14px] bg-cream dark:bg-dark-elevated p-4 border border-ink/10 dark:border-white/10"
               >
                 <div>
                   <span className="inline-block rounded-[8px] bg-flame px-2.5 py-1 font-mono text-xs font-bold text-ink">
@@ -449,17 +498,17 @@ export default function Home() {
       </section>
 
       {/* 7. Seasonal Editorial Spotlight */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 overflow-hidden rounded-[24px] bg-ink text-cream dark:bg-dark-surface dark:border dark:border-white/10 lg:grid-cols-12">
-          <div className="p-8 sm:p-10 lg:col-span-7 flex flex-col justify-center">
-            <span className="text-xs font-semibold uppercase tracking-widest text-flame-dark">
-              Seasonal Feature · Winter Harvest
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 overflow-hidden rounded-[20px] bg-ink text-cream dark:bg-dark-surface dark:border dark:border-white/10 lg:grid-cols-12">
+          <div className="p-8 sm:p-10 lg:col-span-6 flex flex-col justify-center">
+            <span className="text-xs font-bold uppercase tracking-widest text-turmeric">
+              Seasonal Feature · Tamil Heritage
             </span>
             <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold">
-              Heirloom Millets, Nolen Gur &amp; Slow-Simmered Warmth
+              Tirunelveli Halwa, Thinai Millets &amp; Brass Filter Kaapi
             </h2>
             <p className="mt-3 max-w-xl text-sm sm:text-base text-cream/80 dark:text-dark-muted">
-              From Bengal’s date-palm jaggery rosogolla to foxtail millet harvest bowls and red-carrot halwa tarts, explore plates crafted for cooler evenings.
+              From slow-stirred samba wheat halwa in Palayamkottai to foxtail millet harvest bowls in Coimbatore, explore plates rooted in Tamil kitchens.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
@@ -477,21 +526,21 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-6 aspect-[16/9] lg:aspect-auto">
             <img
-              src="/images/restaurants/r11.svg"
-              alt="Millet and Meadow seasonal harvest bowl"
-              width={600}
-              height={400}
+              src="/images/photos/filter-coffee.webp"
+              alt="Frothy South Indian filter coffee in brass davara and tumbler"
+              width={900}
+              height={600}
               loading="lazy"
-              className="h-full w-full object-cover min-h-[240px]"
+              className="h-full w-full object-cover min-h-[260px]"
             />
           </div>
         </div>
       </section>
 
       {/* 8. Sample Testimonials */}
-      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <section className="gsap-reveal mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
           <h2 className="font-display text-2xl sm:text-3xl font-bold text-ink dark:text-dark-text">
             Guest Notes
@@ -505,7 +554,7 @@ export default function Home() {
           {SAMPLE_TESTIMONIALS.map((item) => (
             <blockquote
               key={item.author}
-              className="rounded-[18px] bg-surface dark:bg-dark-surface p-6 border border-ink/8 dark:border-white/10 shadow-(--shadow-soft)"
+              className="rounded-[16px] bg-surface dark:bg-dark-surface p-6 border border-ink/10 dark:border-white/10"
             >
               <p className="font-display text-base leading-relaxed text-ink dark:text-dark-text">
                 “{item.quote}”

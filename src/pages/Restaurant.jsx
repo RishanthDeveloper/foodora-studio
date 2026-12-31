@@ -106,18 +106,18 @@ export default function Restaurant() {
           Back to Discover
         </Link>
 
-        <div className="mt-4 overflow-hidden rounded-[24px] bg-surface dark:bg-dark-surface border border-ink/8 dark:border-white/10 shadow-(--shadow-card)">
+        <div className="mt-4 overflow-hidden rounded-[20px] bg-surface dark:bg-dark-surface border border-ink/10 dark:border-white/10 shadow-(--shadow-card)">
           <div className="grid grid-cols-1 lg:grid-cols-12">
-            <div className="lg:col-span-5 aspect-[3/2] lg:aspect-auto overflow-hidden bg-ink/5">
+            <div className="lg:col-span-6 aspect-[16/9] overflow-hidden bg-ink/5">
               <img
                 src={restaurant.image}
-                alt={restaurant.name}
-                width={600}
-                height={400}
+                alt={`${restaurant.name} signature dish`}
+                width={900}
+                height={600}
                 className="h-full w-full object-cover"
               />
             </div>
-            <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+            <div className="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1 rounded-full bg-ink/6 dark:bg-white/10 px-3 py-1 text-xs font-semibold text-ink dark:text-dark-text">

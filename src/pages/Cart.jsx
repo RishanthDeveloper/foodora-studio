@@ -250,11 +250,11 @@ export default function Cart() {
                 value={couponInput}
                 onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
                 placeholder="Enter code (e.g. CRAVE20)"
-                className="h-11 flex-1 rounded-full border border-ink/15 dark:border-white/15 bg-cream dark:bg-dark-elevated px-4 font-mono text-sm uppercase text-ink dark:text-dark-text"
+                className="h-11 min-w-0 flex-1 rounded-full border border-ink/15 dark:border-white/15 bg-cream dark:bg-dark-elevated px-3.5 font-mono text-sm uppercase text-ink dark:text-dark-text"
               />
               <button
                 type="submit"
-                className="min-h-[44px] rounded-full bg-ink px-5 text-xs font-semibold text-cream dark:bg-dark-text dark:text-ink hover:opacity-90 transition"
+                className="min-h-[44px] shrink-0 rounded-full bg-ink px-4 sm:px-5 text-xs font-semibold text-cream dark:bg-dark-text dark:text-ink hover:opacity-90 transition"
               >
                 Apply
               </button>
